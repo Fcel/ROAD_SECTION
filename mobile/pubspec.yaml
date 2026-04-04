@@ -1,0 +1,44 @@
+name: road_section_mobile
+description: Yol Kesiti Analiz Uygulaması - LandXML tabanlı güzergah ve hafriyat analizi
+version: 1.0.0+1
+
+publish_to: none
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP
+  http: ^1.2.0
+
+  # Harita
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.0
+
+  # Grafik
+  fl_chart: ^0.68.0
+
+  # Dosya seçici
+  file_picker: ^8.1.2
+
+  # Durum yönetimi
+  provider: ^6.1.2
+
+  # Dosya paylaşım / dışa aktarma
+  share_plus: ^10.0.2
+  path_provider: ^2.1.3
+
+  # İkonlar
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
